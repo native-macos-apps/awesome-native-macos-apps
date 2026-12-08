@@ -61,6 +61,13 @@ categories:
         license: "Open Source"
         price: free
         status: active
+      - name: "Klakk"
+        description: "Keyboard sounds as you type. Three-day trial, then US$6.99 plus applicable tax as a one-time purchase"
+        url: "https://tryklakk.com/en/download/#website-mac"
+        icon: "https://tryklakk.com/assets/images/logo.png"
+        tags: [audio, keyboard]
+        price: paid
+        status: active
       - name: "Muxie"
         description: "Last.fm scrobbler for Apple Music, Spotify Desktop, iPod Classic, Rockbox devices and some others"
         url: "https://muxie.duhnnie.com"
