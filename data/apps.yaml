@@ -491,6 +491,14 @@ categories:
         license: "Open Source"
         price: free
         status: active
+      - name: "SWizardNeo"
+        description: "Free open-source macOS Switch file transfer and game installer (MTP, DBIbackend, FTP, Hekate USB), 14 languages"
+        url: "https://github.com/SSStingg/SWizardNeo"
+        icon: "https://raw.githubusercontent.com/SSStingg/SWizardNeo/main/Assets/logo.png"
+        tags: [file, management, transfer, open-source]
+        license: "GPL-3.0"
+        price: free
+        status: active
       - name: "Transmit"
         description: "File transfer apps"
         url: "https://panic.com/transmit"
