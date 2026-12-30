@@ -1352,6 +1352,14 @@ categories:
         tags: [system, utilities, eu]
         price: free
         status: active
+      - name: "Papack"
+        description: "Free open-source macOS app and data migration to external drives, one-click cleanup, WeChat/QQ cleanup, 14 languages"
+        url: "https://github.com/SSStingg/Papack"
+        icon: "https://raw.githubusercontent.com/SSStingg/Papack/main/icon1024.png"
+        tags: [system, utilities, cleanup, open-source]
+        license: "GPL-3.0"
+        price: free
+        status: active
       - name: "Pearcleaner"
         description: "Powerful Mac app cleaner"
         url: "https://pearcleaner.com"
